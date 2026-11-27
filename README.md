@@ -5,6 +5,8 @@ Official Homebrew tap for [Papilot](https://papilot.ai) on macOS.
 ## Install
 
 ```sh
+brew tap PapilotAI/tap
+brew trust PapilotAI/tap   # required on Homebrew 7+
 brew install --cask PapilotAI/tap/papilot
 ```
 
