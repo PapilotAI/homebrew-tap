@@ -1,9 +1,9 @@
 cask "papilot" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.17.1"
-  sha256 arm:   "fc777351cce6ac157bbcc6b15da27fdf053cc0958865a1fd2ee83de21268a24e",
-         intel: "837f5a9e82599036015afb8f47062fc96a4dc5426258417581daabb3176cb5d4"
+  version "0.17.2"
+  sha256 arm:   "1213e7c7dbe30cf025ccfcee01f04e63a4958639a933ef15fcbf481c58a72607",
+         intel: "7e28a62c66fe9dfd94a37a86e5bda71ccdf0ca18d8fdfc8523dd7e40f14ff5ba"
 
   url "https://github.com/PapilotAI/papilot/releases/download/v#{version}/Papilot-#{version}-mac-#{arch}.dmg"
   name "Papilot"
